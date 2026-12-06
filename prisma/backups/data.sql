@@ -4,7 +4,7 @@ SET session_replication_role = replica;
 -- PostgreSQL database dump
 --
 
--- \restrict G1BQ7sWfFIEPMVPfuhqlWhoqQKdJojgKb6KBBGQeEBG6eOWuN0TOUsdavR8nmFm
+-- \restrict NbbI20uviBcDF1m4caf9fz4Uj1PoIYENx0VGJrZMVDaQ44oEoNbAeyE0X5dX3Z4
 
 -- Dumped from database version 15.8
 -- Dumped by pg_dump version 17.12
@@ -4313,6 +4313,6 @@ SELECT pg_catalog.setval('"auth"."refresh_tokens_id_seq"', 747, true);
 -- PostgreSQL database dump complete
 --
 
--- \unrestrict G1BQ7sWfFIEPMVPfuhqlWhoqQKdJojgKb6KBBGQeEBG6eOWuN0TOUsdavR8nmFm
+-- \unrestrict NbbI20uviBcDF1m4caf9fz4Uj1PoIYENx0VGJrZMVDaQ44oEoNbAeyE0X5dX3Z4
 
 RESET ALL;
